@@ -107,8 +107,9 @@ def database():
 
 
 def initialize_database():
+    data_dir_existed = DATA_DIR.exists()
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    if os.name != "nt":
+    if os.name != "nt" and not data_dir_existed:
         DATA_DIR.chmod(0o700)
     with database() as connection:
         connection.execute("BEGIN IMMEDIATE")
