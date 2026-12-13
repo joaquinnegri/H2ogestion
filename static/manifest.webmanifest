@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Observatorio de Ingeniería en Territorio",
+  "short_name": "Observatorio",
+  "description": "Avisos y oportunidades de ingeniería georreferenciados.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eaf5f1",
+  "theme_color": "#14484a",
+  "icons": [
+    {
+      "src": "/static/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
